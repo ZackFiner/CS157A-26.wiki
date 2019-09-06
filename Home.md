@@ -1,5 +1,5 @@
 # Project Documentation
-* Proposal: https://docs.google.com/document/d/1IcwN95EiWhgI9mjhy-N-dl5jltKNnzZ_7_KFy-NgPNA/edit
+* [Proposal](https://docs.google.com/document/d/1IcwN95EiWhgI9mjhy-N-dl5jltKNnzZ_7_KFy-NgPNA/edit)
 
 # Project Backlog
 * TODO
